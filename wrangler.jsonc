@@ -1,0 +1,8 @@
+{
+  "name": "outline",
+  "main": "./build/server/index.js",
+  "compatibility_date": "2024-03-27",
+  "build": {
+    "command": "yarn build"
+  }
+}
